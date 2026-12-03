@@ -245,6 +245,8 @@ def build():
     rule(d, M, y, CW, px=1)
     d.text((W // 2, y + 6), "THE THURSDAY GAZETTE  •  THURSDAY 3 DECEMBER 2026",
            font=font(SANS, 11), fill=GREY, anchor="ma")
+    # thin frame around the whole front page
+    d.rectangle([5, 5, W - 6, H - 6], outline=INK, width=2)
     return img
 
 
